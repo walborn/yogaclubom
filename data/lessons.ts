@@ -175,7 +175,7 @@ const lessons: Lesson[] = [
     title: 'Йога голоса и Гонг-медитация',
     level: 'Лёгкий',
     master: 'Ольга',
-    notes: '13 декабря отмена',
+    notes: '',
   },
   {
     weekday: 'Вс',
