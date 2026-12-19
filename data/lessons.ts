@@ -170,15 +170,6 @@ const lessons: Lesson[] = [
   // Воскресенье
   {
     weekday: 'Вс',
-    start: '17:15',
-    finish: '18:45',
-    title: 'Йога голоса и Гонг-медитация',
-    level: 'Лёгкий',
-    master: 'Ольга',
-    notes: '',
-  },
-  {
-    weekday: 'Вс',
     start: '19:00',
     finish: '20:30',
     title: 'Хатха-йога с акцентом на медитацию',
